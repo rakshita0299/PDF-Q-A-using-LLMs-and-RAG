@@ -1,0 +1,10 @@
+{"id": "q1", "question": "What are the key safety requirements in Monopoly?", "answer_ref": "Players must follow all rules including buying properties, paying rent, and not moving out of turn.", "filename": "monopoly_handbook.pdf"}
+{"id": "q2", "question": "How many players can play Codenames?", "answer_ref": "Codenames is designed for 2 to 8 players with teams.", "filename": "codenames_rules.pdf"}
+{"id": "q3", "question": "What is the objective of Ticket to Ride?", "answer_ref": "The objective is to collect the most points by completing train routes between cities on the board.", "filename": "ticket_to_ride_rulebook.pdf"}
+{"id": "q4", "question": "What happens when a player lands on Free Parking in Monopoly?", "answer_ref": "Landing on Free Parking means the player is safe and does not pay or receive anything.", "filename": "monopoly_handbook.pdf"}
+{"id": "q5", "question": "How does the clue-giving work in Codenames?", "answer_ref": "One player gives one-word clues to help their team guess the correct words on the board.", "filename": "codenames_rules.pdf"}
+{"id": "q6", "question": "In Monopoly, how much money do you collect when you pass GO?", "answer_ref": "Collect $200 from the Bank when you pass GO.", "filename": "monopoly_handbook.pdf"}
+{"id": "q7", "question": "In Codenames, what happens if a team selects the assassin word?", "answer_ref": "If a team chooses the assassin, they immediately lose the game.", "filename": "codenames_rules.pdf"}
+{"id": "q8", "question": "In Ticket to Ride, how many train pieces does each player start with?", "answer_ref": "Each player starts with 45 train pieces.", "filename": "ticket_to_ride_rulebook.pdf"}
+{"id": "q9", "question": "In Monopoly, what happens if a player rolls doubles three times in a row?", "answer_ref": "Rolling doubles three times consecutively sends the player directly to Jail without passing GO or collecting $200.", "filename": "monopoly_handbook.pdf"}
+{"id": "q10", "question": "In Codenames, how many word cards are laid out in standard play?", "answer_ref": "25 word cards arranged in a 5×5 grid.", "filename": "codenames_rules.pdf"}

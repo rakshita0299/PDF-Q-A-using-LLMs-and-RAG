@@ -1,0 +1,31 @@
+services:
+  rag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: boardgame-rag:cpu
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_DIR: /app/data
+      INDEX_PATH: /app/store/rag_index.faiss
+      RECORDS_PATH: /app/store/rag_records.pkl
+      HITL_LOG: /app/store/hitl_queue.jsonl
+      EMBED_MODEL: sentence-transformers/all-MiniLM-L6-v2
+      HF_HOME: /app/hf_home
+    volumes:
+      - type: bind
+        source: ./app/.data
+        target: /app/data
+        read_only: true
+      - type: volume
+        source: rag_store
+        target: /app/store
+      - type: volume
+        source: hf_cache
+        target: /app/hf_home
+    restart: unless-stopped
+
+volumes:
+  rag_store:
+  hf_cache:

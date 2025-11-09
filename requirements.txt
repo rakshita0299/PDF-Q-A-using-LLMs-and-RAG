@@ -1,0 +1,14 @@
+# Python 3.10 or 3.11 recommended
+
+fastapi==0.111.0
+uvicorn==0.30.1
+sentence-transformers==2.7.0
+torch==2.3.1          
+faiss-cpu>=1.8.0,<1.13
+pdfplumber==0.10.4
+#pdfminer.six==20221105
+prometheus-client==0.20.0
+
+numpy==1.26.4
+requests==2.32.3
+pydantic==2.7.1      
